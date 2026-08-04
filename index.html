@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roster · A Full Engineering &amp; Growth Bench for Claude Code</title>
+<meta name="description" content="Roster drops 12 specialist agents, 8 skills and 10 slash commands into Claude Code with one command — so one person can plan, build, test, ship and sell a real product.">
+<meta name="theme-color" content="#0a0a0a">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Roster · A Full Engineering & Growth Bench for Claude Code">
+<meta property="og:description" content="12 specialists for code and growth, installed with one command. No padding. Pay once, keep it forever.">
+<meta property="og:url" content="https://roster.dev">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230a0a0a'/><path d='M9 22V10h6.5a3.8 3.8 0 010 7.6H13l4 4.4h-3.2l-3.6-4.4V22H9z' fill='%23e04e1b'/></svg>">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ═══════════════ NAV ═══════════════ -->
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <a class="brand" href="#top" aria-label="Roster home">
+      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="7.5" fill="#f2f2f0"/>
+        <path d="M9.4 22.6V9.4h6.9a4.05 4.05 0 011.1 7.95l3.9 5.25h-3.35l-3.6-5h-1.75v5H9.4zm3.2-7.5h3.4a1.75 1.75 0 100-3.5h-3.4v3.5z" fill="#0a0a0a"/>
+      </svg>
+      <span class="brand__name">Roster</span>
+    </a>
+
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#inside">What's inside</a>
+      <a href="#benches">Benches</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <div class="nav__right">
+      <a class="btn btn--sm" href="#pricing">Get Roster <span class="arw">↗</span></a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mobilemenu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobilemenu" id="mobilemenu" hidden>
+    <a href="#inside">What's inside</a>
+    <a href="#benches">Benches</a>
+    <a href="#how">How it works</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#faq">FAQ</a>
+    <a class="btn" href="#pricing">Get Roster <span class="arw">↗</span></a>
+  </div>
+</header>
+
+<main id="main">
+<span id="top"></span>
+
+<!-- ═══════════════ HERO ═══════════════ -->
+<section class="hero">
+  <div class="hero__glow" aria-hidden="true"></div>
+  <div class="hero__grid" aria-hidden="true"></div>
+
+  <div class="wrap hero__in">
+    <div class="eyebrow eyebrow--pill" data-reveal>
+      <span class="tag">NEW</span>
+      Your standing bench for Claude&nbsp;Code
+    </div>
+
+    <h1 data-reveal data-reveal-d="1">
+      Ship like a full team,<br class="br-d"> with a team of one.
+    </h1>
+
+    <p class="hero__sub" data-reveal data-reveal-d="2">
+      Roster installs <strong>12 specialist agents</strong>, <strong>8 skills</strong> and
+      <strong>10 slash commands</strong> into your project with a single command — so one person
+      can plan, build, review, ship <em>and</em> sell a real product.
+    </p>
+
+    <div class="hero__cta" data-reveal data-reveal-d="3">
+      <a class="btn btn--lg" href="#pricing">Get Roster <span class="arw">↗</span></a>
+      <a class="btn btn--ghost btn--lg" href="#inside"><span class="play">▷</span> See what's inside</a>
+    </div>
+
+    <p class="hero__proof" data-reveal data-reveal-d="4">
+      <span class="dot dot--live"></span>
+      Every file hand-written and distinct. <strong>No padding, no filler.</strong>
+    </p>
+
+    <p class="hero__meta mono" data-reveal data-reveal-d="5">
+      REQUIRES CLAUDE CODE · ONE-TIME PAYMENT · UPDATES FOR LIFE
+    </p>
+
+    <!-- terminal -->
+    <div class="term" data-reveal data-reveal-d="6">
+      <div class="term__bar">
+        <span class="term__dots"><i></i><i></i><i></i></span>
+        <span class="term__title mono">your-project — bash — 80×24</span>
+      </div>
+      <pre class="term__body mono" id="term"><code></code></pre>
+    </div>
+  </div>
+
+  <!-- marquee -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__row" data-dir="l">
+      <div class="marquee__track">
+        <span class="chip">◆ tech-lead</span><span class="chip">◆ api-architect</span><span class="chip cmd">$ /scaffold-api</span><span class="chip">◆ react-specialist</span><span class="chip">◆ postgres-pro</span><span class="chip cmd">$ /review-pr</span><span class="chip">◆ code-reviewer</span><span class="chip">◆ test-author</span><span class="chip cmd">$ /test-gaps</span><span class="chip">◆ debugger</span><span class="chip">◆ security-auditor</span><span class="chip cmd">$ /ship-check</span><span class="chip">◆ docs-writer</span><span class="chip cmd">$ /perf-audit</span>
+      </div>
+    </div>
+    <div class="marquee__row" data-dir="r">
+      <div class="marquee__track">
+        <span class="chip">◆ growth-lead</span><span class="chip cmd">$ /launch-plan</span><span class="chip">◆ seo-specialist</span><span class="chip cmd">$ /landing-copy</span><span class="chip">◆ brand-voice</span><span class="chip cmd">$ /email-drip</span><span class="chip skl">§ api-design</span><span class="chip skl">§ testing-strategy</span><span class="chip cmd">$ /blog-post</span><span class="chip skl">§ sql-tuning</span><span class="chip skl">§ a11y-audit</span><span class="chip cmd">$ /seo-audit</span><span class="chip skl">§ cro</span><span class="chip skl">§ pricing</span><span class="chip skl">§ release-checklist</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ PROBLEM ═══════════════ -->
+<section class="sec" id="inside">
+  <div class="wrap">
+    <p class="eyebrow mono" data-reveal>THE SOLO-BUILDER TAX</p>
+    <h2 class="sec__title" data-reveal>You're covering five roles.<br class="br-d"> Nobody's covering you.</h2>
+    <p class="sec__lede" data-reveal>
+      Claude Code is extraordinary. But out of the box it's one generalist waiting on one prompt
+      at a time — which means every decision, every review and every launch task still routes
+      through you.
+    </p>
+
+    <div class="grid grid--4 pains">
+      <article class="card card--pain" data-reveal>
+        <span class="x">✕</span>
+        <h3>You re-explain everything, daily</h3>
+        <p>Each new session you retype your stack, your conventions, your tone. Context dies at the end of the chat and you pay for it again tomorrow.</p>
+      </article>
+      <article class="card card--pain" data-reveal data-reveal-d="1">
+        <span class="x">✕</span>
+        <h3>One generalist, zero specialists</h3>
+        <p>The same assistant guesses at Postgres indexes, React state, IAM policy and pricing copy. Broadly competent, precisely average.</p>
+      </article>
+      <article class="card card--pain" data-reveal data-reveal-d="2">
+        <span class="x">✕</span>
+        <h3>Writing code isn't shipping</h3>
+        <p>You can generate features all week while positioning, launch copy, SEO and onboarding emails quietly stack up behind you.</p>
+      </article>
+      <article class="card card--pain" data-reveal data-reveal-d="3">
+        <span class="x">✕</span>
+        <h3>No second pair of eyes</h3>
+        <p>No reviewer, no test author, no security pass. Regressions and leaked secrets ship because there was nobody left to catch them.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ SOLUTION / FEATURES ═══════════════ -->
+<section class="sec sec--tint">
+  <div class="wrap">
+    <p class="eyebrow mono" data-reveal>A BENCH, NOT A CHATBOT</p>
+    <h2 class="sec__title" data-reveal>Stop prompting a generalist.<br class="br-d"> Start delegating to specialists.</h2>
+    <p class="sec__lede" data-reveal>
+      Everything lands in your project's <code>.claude/</code> folder, so Claude Code discovers it
+      on its own. There's no new app, no dashboard, no second subscription — it's the Claude Code
+      you already use, with a bench behind it.
+    </p>
+
+    <div class="feats">
+      <!-- feature 1 -->
+      <article class="feat" data-reveal>
+        <div class="feat__body">
+          <p class="eyebrow mono">ONE COMMAND</p>
+          <h3>Installed and working in under two minutes</h3>
+          <p>Paste a single <code>npx</code> line, pick your benches, done. No global install, no config file to hand-write, nothing to wire up. Agents, skills and commands drop into <code>.claude/</code> and Claude Code picks them up on the next prompt.</p>
+          <a class="link" href="#pricing">Get Roster <span class="arw">↗</span></a>
+        </div>
+        <div class="feat__art">
+          <div class="term term--flat">
+            <div class="term__bar"><span class="term__dots"><i></i><i></i><i></i></span><span class="term__title mono">install</span></div>
+            <pre class="term__body mono"><code><span class="c-dim">$</span> npx github:you/roster init
+
+<span class="c-acc">◇</span>  Which benches should I install?
+   <span class="c-grn">●</span> build    <span class="c-dim">9 agents · 5 skills · 5 cmds</span>
+   <span class="c-grn">●</span> launch   <span class="c-dim">3 agents · 3 skills · 5 cmds</span>
+
+<span class="c-grn">✔</span> Wrote 12 agents      <span class="c-dim">.claude/agents/</span>
+<span class="c-grn">✔</span> Wrote 8 skills       <span class="c-dim">.claude/skills/</span>
+<span class="c-grn">✔</span> Wrote 10 commands    <span class="c-dim">.claude/commands/</span>
+<span class="c-grn">✔</span> Generated CLAUDE.md  <span class="c-dim">(yours was untouched)</span>
+
+<span class="c-dim">Bench is live. Try:</span> use tech-lead to plan auth</code></pre>
+          </div>
+        </div>
+      </article>
+
+      <!-- feature 2 -->
+      <article class="feat feat--rev" data-reveal>
+        <div class="feat__body">
+          <p class="eyebrow mono">NO FORCED FRAMEWORK</p>
+          <h3>It adapts to the codebase you already have</h3>
+          <p>Agents read your repo and match the patterns that are already there, instead of pouring somebody else's architecture over the top. Describe the project once in <code>CLAUDE.md</code> and you never explain it again.</p>
+          <a class="link" href="#benches">Explore the benches <span class="arw">↗</span></a>
+        </div>
+        <div class="feat__art">
+          <ul class="checks">
+            <li><span class="ck">✓</span> Next.js · Django · Rails · Go · Rust · Laravel</li>
+            <li><span class="ck">✓</span> Reads your <code>CLAUDE.md</code> once, remembers it always</li>
+            <li><span class="ck">✓</span> Mirrors your naming, testing and folder conventions</li>
+            <li><span class="ck">✓</span> Zero forced architecture, zero vendor lock-in</li>
+            <li><span class="ck">✓</span> Monorepo-aware — per-package benches supported</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- feature 3 -->
+      <article class="feat" data-reveal>
+        <div class="feat__body">
+          <p class="eyebrow mono">FIRST COMMIT TO LAUNCH DAY</p>
+          <h3>Two benches. One continuous handoff.</h3>
+          <p>Engineers who build and harden the feature, and a growth side that writes the launch, the emails and the SEO around it — all reading the same project context. Most kits stop at the code. This one walks the product out to customers.</p>
+          <a class="link" href="#pricing">Get both benches <span class="arw">↗</span></a>
+        </div>
+        <div class="feat__art">
+          <ul class="checks">
+            <li><span class="ic">🛠</span> <strong>Build</strong> — 9 agents · 5 skills · 5 commands</li>
+            <li><span class="ic">📣</span> <strong>Launch</strong> — 3 agents · 3 skills · 5 commands</li>
+            <li><span class="ck">✓</span> <code>roster update</code> → free, forever</li>
+            <li><span class="ck">✓</span> New Claude model ships → your whole bench levels up</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ BENCHES ═══════════════ -->
+<section class="sec" id="benches">
+  <div class="wrap">
+    <p class="eyebrow mono" data-reveal>TWO BENCHES · TAKE ONE OR BOTH</p>
+    <h2 class="sec__title" data-reveal>A full software team.<br class="br-d"> A full growth team.</h2>
+    <p class="sec__lede" data-reveal>
+      Both are native Claude Code packages: <strong>agents</strong> you call by name,
+      <strong>skills</strong> Claude loads by itself exactly when they're relevant, and
+      <strong>slash commands</strong> you fire straight from the prompt.
+    </p>
+
+    <div class="grid grid--2 kits">
+      <article class="kit" data-reveal>
+        <div class="kit__top">
+          <span class="pill">BUILD</span>
+          <h3>The Build Bench</h3>
+          <p class="kit__tag mono">THE SOFTWARE TEAM</p>
+        </div>
+        <div class="kit__stats">
+          <div><b>9</b><span class="mono">AGENTS</span></div>
+          <div><b>5</b><span class="mono">SKILLS</span></div>
+          <div><b>5</b><span class="mono">COMMANDS</span></div>
+        </div>
+        <ul class="kit__list">
+          <li><span class="ck">✓</span> <code>tech-lead</code> decomposes multi-file work and delegates it — it doesn't write production code itself.</li>
+          <li><span class="ck">✓</span> Building: <code>api-architect</code>, <code>react-specialist</code>, <code>postgres-pro</code>, <code>docs-writer</code>.</li>
+          <li><span class="ck">✓</span> Quality gates: <code>code-reviewer</code>, <code>test-author</code>, <code>debugger</code>, <code>security-auditor</code>.</li>
+          <li><span class="ck">✓</span> 5 skills: API design, testing strategy, SQL tuning, accessibility, release gating.</li>
+          <li><span class="ck">✓</span> <code>/scaffold-api</code>, <code>/review-pr</code>, <code>/test-gaps</code>, <code>/ship-check</code>, <code>/perf-audit</code>.</li>
+        </ul>
+      </article>
+
+      <article class="kit" data-reveal data-reveal-d="1">
+        <div class="kit__top">
+          <span class="pill pill--alt">LAUNCH</span>
+          <h3>The Launch Bench</h3>
+          <p class="kit__tag mono">THE GROWTH TEAM</p>
+        </div>
+        <div class="kit__stats">
+          <div><b>3</b><span class="mono">AGENTS</span></div>
+          <div><b>3</b><span class="mono">SKILLS</span></div>
+          <div><b>5</b><span class="mono">COMMANDS</span></div>
+        </div>
+        <ul class="kit__list">
+          <li><span class="ck">✓</span> <code>growth-lead</code> finds the actual constraint in your funnel — and refuses to plan acquisition while retention is broken.</li>
+          <li><span class="ck">✓</span> <code>brand-voice</code> keeps every draft on-tone and cuts any claim you can't substantiate.</li>
+          <li><span class="ck">✓</span> <code>seo-specialist</code> works technical SEO first — content can't rank on a page search can't render.</li>
+          <li><span class="ck">✓</span> 3 skills: SEO audit, conversion optimisation, pricing &amp; packaging.</li>
+          <li><span class="ck">✓</span> <code>/launch-plan</code>, <code>/landing-copy</code>, <code>/seo-audit</code>, <code>/email-drip</code>, <code>/blog-post</code>.</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="statband" data-reveal>
+      <!-- The real number is the markup default, so it stays correct if the
+           counter animation never runs. JS resets to 0 only when it animates. -->
+      <div><b class="count" data-to="12">12</b><span class="mono">SPECIALIST AGENTS</span></div>
+      <div><b class="count" data-to="8">8</b><span class="mono">PRE-BUILT SKILLS</span></div>
+      <div><b class="count" data-to="10">10</b><span class="mono">SLASH COMMANDS</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ HOW ═══════════════ -->
+<section class="sec sec--tint" id="how">
+  <div class="wrap">
+    <div class="split" data-reveal>
+      <div>
+        <p class="eyebrow mono">HOW IT WORKS</p>
+        <h2 class="sec__title sec__title--l">One command. No setup.<br class="br-d"> No copy-pasting.</h2>
+      </div>
+      <div class="split__side">
+        <p>From checkout to a working bench in under two minutes.</p>
+        <a class="btn" href="#pricing">Get Roster <span class="arw">↗</span></a>
+      </div>
+    </div>
+
+    <ol class="steps">
+      <li class="step" data-reveal>
+        <span class="step__n mono">01</span>
+        <h3>Install</h3>
+        <p>Run the <code>npx github:…/roster init</code> one-liner from your private repo's README. Choose build, launch, or both. Nothing global, nothing to configure.</p>
+      </li>
+      <li class="step" data-reveal data-reveal-d="1">
+        <span class="step__n mono">02</span>
+        <h3>Teach it your project — once</h3>
+        <p>Fill in the generated <code>CLAUDE.md</code>: stack, conventions, brand voice, non-negotiables. Every agent reads it before it does anything else.</p>
+      </li>
+      <li class="step" data-reveal data-reveal-d="2">
+        <span class="step__n mono">03</span>
+        <h3>Delegate and ship</h3>
+        <p>In Claude Code, just ask — <em>"use tech-lead to build auth"</em> or <code>/launch-plan for v2</code>. The right specialist picks it up and pulls in the others it needs.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ═══════════════ BENEFITS ═══════════════ -->
+<section class="sec">
+  <div class="wrap">
+    <p class="eyebrow mono" data-reveal>WHY IT STAYS INSTALLED</p>
+    <h2 class="sec__title" data-reveal>Built to live in real repos.</h2>
+
+    <div class="grid grid--3 bens">
+      <article class="card" data-reveal>
+        <span class="glyph">⌥</span>
+        <h3>Take only what you need</h3>
+        <p>Only want the debugger? <code>roster add agent debugger</code>. Pull one specialist or all 12. It's never all-or-nothing.</p>
+      </article>
+      <article class="card" data-reveal data-reveal-d="1">
+        <span class="glyph">▣</span>
+        <h3>It can't clobber your project</h3>
+        <p>Installs are non-destructive by design. Your existing <code>CLAUDE.md</code>, settings and custom agents are never overwritten — conflicts are reported, not resolved behind your back.</p>
+      </article>
+      <article class="card" data-reveal data-reveal-d="2">
+        <span class="glyph">∞</span>
+        <h3>Pay once, keep it</h3>
+        <p>No subscription and no seats. Run <code>roster update</code> whenever you like to pull the newest specialists. Free, for as long as the project exists.</p>
+      </article>
+      <article class="card" data-reveal>
+        <span class="glyph">≈</span>
+        <h3>Sounds like you, not a template</h3>
+        <p>Agents learn your codebase and your voice from <code>CLAUDE.md</code>, so what comes back reads like something you'd have written yourself.</p>
+      </article>
+      <article class="card" data-reveal data-reveal-d="1">
+        <span class="glyph">⇄</span>
+        <h3>Specialists that team up</h3>
+        <p>They chain, fan out in parallel and hand off to each other. An orchestrator picks the play so you're not manually routing every task.</p>
+      </article>
+      <article class="card" data-reveal data-reveal-d="2">
+        <span class="glyph">§</span>
+        <h3>Clean provenance</h3>
+        <p>Curated from MIT and Apache-2.0 sources with attribution and license files preserved in <code>CREDITS.md</code>. Nothing murky, nothing to unpick later.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ COMPARISON ═══════════════ -->
+<section class="sec sec--tint">
+  <div class="wrap">
+    <p class="eyebrow mono" data-reveal>COMPARISON</p>
+    <h2 class="sec__title" data-reveal>How it stacks up.</h2>
+
+    <div class="tablewrap" data-reveal>
+      <table class="cmp">
+        <thead>
+          <tr><th scope="col"><span class="sr">Feature</span></th><th scope="col">TYPICAL KITS</th><th scope="col" class="is-us">ROSTER</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">What you actually get</th><td>A big number, mostly padding</td><td class="is-us"><b>12 agents · 8 skills · 10 commands — every one distinct</b></td></tr>
+          <tr><th scope="row">Engineering <em>and</em> growth</th><td><span class="no">✕</span></td><td class="is-us"><span class="yes">✓</span> both benches, one install</td></tr>
+          <tr><th scope="row">Installer</th><td>Copy-paste, or a bun-only CLI</td><td class="is-us"><span class="yes">✓</span> <code>npx</code> · Node 18+</td></tr>
+          <tr><th scope="row">Cherry-pick one component</th><td><span class="no">✕</span></td><td class="is-us"><span class="yes">✓</span> <code>add agent / skill / command</code></td></tr>
+          <tr><th scope="row">Tech stack</th><td>Usually locked to one</td><td class="is-us"><span class="yes">✓</span> any — adapts via <code>CLAUDE.md</code></td></tr>
+          <tr><th scope="row">Non-destructive install</th><td>Rarely</td><td class="is-us"><span class="yes">✓</span> never overwrites your files</td></tr>
+          <tr><th scope="row">Updates over time</th><td>Sometimes</td><td class="is-us"><span class="yes">✓</span> lifetime, included</td></tr>
+          <tr><th scope="row">Open-source attribution</th><td>Rarely</td><td class="is-us"><span class="yes">✓</span> full <code>CREDITS.md</code> + licenses</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="prompt" data-reveal>
+      <div>
+        <h3>Not sure it fits your workflow?</h3>
+        <p>Tell us your stack and what you're building. We'll tell you honestly whether it helps.</p>
+      </div>
+      <a class="btn btn--ghost" href="mailto:hello@roster.dev">Talk to us <span class="arw">↗</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ PRICING ═══════════════ -->
+<section class="sec" id="pricing">
+  <div class="wrap">
+    <p class="eyebrow mono" data-reveal>PRICING</p>
+    <h2 class="sec__title" data-reveal>Less than an hour of contractor time.<br class="br-d"> Yours for good.</h2>
+    <p class="sec__lede" data-reveal>
+      One payment, lifetime access, every future update included. Delivered as private-repo access
+      the moment you check out. No subscription, no seats. Works on any Claude Code plan — Pro, Max,
+      Team or API.
+    </p>
+
+    <div class="ladder" data-reveal>
+      <span class="ladder__now">$99 <i class="mono">LAUNCH PRICE</i></span>
+      <span class="ladder__step">$139 <i class="mono">NEXT 50</i></span>
+      <span class="ladder__step">$179 <i class="mono">AFTER THAT</i></span>
+    </div>
+
+    <div class="grid grid--3 plans">
+      <article class="plan" data-reveal>
+        <h3>Build Bench</h3>
+        <p class="plan__tag mono">THE SOFTWARE TEAM</p>
+        <p class="plan__price"><span class="cur">$</span>59<span class="per mono">ONE-TIME · LIFETIME UPDATES</span></p>
+        <a class="btn btn--ghost btn--block" href="#">Get the Build Bench <span class="arw">↗</span></a>
+        <ul>
+          <li><span class="ck">✓</span> 9 engineering agents</li>
+          <li><span class="ck">✓</span> 5 pre-built skills</li>
+          <li><span class="ck">✓</span> 5 slash commands</li>
+          <li><span class="ck">✓</span> <code>CLAUDE.md</code> template + CLI</li>
+          <li><span class="ck">✓</span> Private repo + lifetime updates</li>
+        </ul>
+      </article>
+
+      <article class="plan plan--feat" data-reveal data-reveal-d="1">
+        <span class="plan__ribbon mono">LAUNCH PRICE</span>
+        <h3>Complete Roster</h3>
+        <p class="plan__tag mono">BUILD + LAUNCH</p>
+        <p class="plan__price"><span class="cur">$</span>99<s class="was">$139</s><span class="per mono">ONE-TIME · LIFETIME UPDATES</span></p>
+        <a class="btn btn--block" href="#">Get the Complete Roster <span class="arw">↗</span></a>
+        <ul>
+          <li><span class="ck">✓</span> Everything in both benches</li>
+          <li><span class="ck">✓</span> 12 agents · 8 skills · 10 commands</li>
+          <li><span class="ck">✓</span> Ship the code <em>and</em> the launch</li>
+          <li><span class="ck">✓</span> Both <code>CLAUDE.md</code> templates</li>
+          <li><span class="ck">✓</span> Private repo + lifetime updates</li>
+        </ul>
+      </article>
+
+      <article class="plan" data-reveal data-reveal-d="2">
+        <h3>Launch Bench</h3>
+        <p class="plan__tag mono">THE GROWTH TEAM</p>
+        <p class="plan__price"><span class="cur">$</span>59<span class="per mono">ONE-TIME · LIFETIME UPDATES</span></p>
+        <a class="btn btn--ghost btn--block" href="#">Get the Launch Bench <span class="arw">↗</span></a>
+        <ul>
+          <li><span class="ck">✓</span> 3 growth agents</li>
+          <li><span class="ck">✓</span> 3 pre-built skills</li>
+          <li><span class="ck">✓</span> 5 slash commands</li>
+          <li><span class="ck">✓</span> Brand <code>CLAUDE.md</code> template + CLI</li>
+          <li><span class="ck">✓</span> Private repo + lifetime updates</li>
+        </ul>
+      </article>
+    </div>
+
+    <p class="secure mono" data-reveal>[ SECURE CHECKOUT · INSTANT PRIVATE-REPO ACCESS · 14-DAY REFUND ]</p>
+  </div>
+</section>
+
+<!-- ═══════════════ FAQ ═══════════════ -->
+<section class="sec sec--tint" id="faq">
+  <div class="wrap">
+    <div class="split" data-reveal>
+      <div>
+        <p class="eyebrow mono">FAQ</p>
+        <h2 class="sec__title sec__title--l">Questions, answered.</h2>
+      </div>
+      <div class="split__side">
+        <p class="eyebrow mono">STILL STUCK?</p>
+        <a class="btn btn--ghost" href="mailto:hello@roster.dev">Email us <span class="arw">↗</span></a>
+      </div>
+    </div>
+
+    <div class="faq" data-reveal>
+      <details class="qa">
+        <summary><span class="qa__n mono">01</span> Do I need Claude Code? Will it work with Cursor or ChatGPT?<span class="qa__ic">+</span></summary>
+        <div class="qa__a"><p>Roster is built specifically for Claude Code's <code>.claude/</code> convention — agents, skills and slash commands are loaded by Claude Code itself, so you do need it installed. The skills are plain Markdown, so they're readable anywhere, but the automatic loading and delegation only happen inside Claude Code.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span class="qa__n mono">02</span> What exactly do I get after checkout?<span class="qa__ic">+</span></summary>
+        <div class="qa__a"><p>Instant access to a private Git repository containing every agent, skill and command, the <code>roster</code> CLI, both <code>CLAUDE.md</code> templates and a <code>CREDITS.md</code> with full licensing. You install from that repo with one <code>npx</code> command and pull updates with <code>roster update</code>.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span class="qa__n mono">03</span> Do I need to know how to code?<span class="qa__ic">+</span></summary>
+        <div class="qa__a"><p>For the Launch bench, no — writing copy, SEO and campaigns works fine if you can run a terminal command. For the Build bench you should be comfortable reading a diff and judging whether the change is right. Roster makes a competent developer much faster; it doesn't replace knowing what "correct" looks like.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span class="qa__n mono">04</span> Does it lock me into a framework?<span class="qa__ic">+</span></summary>
+        <div class="qa__a"><p>No. There's no scaffolding, no starter app and no opinion about your folder structure. Agents read your <code>CLAUDE.md</code> and your existing code, then follow the conventions already there. Deleting the <code>.claude/</code> folder removes it completely — nothing else in your repo changes.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span class="qa__n mono">05</span> How do updates work?<span class="qa__ic">+</span></summary>
+        <div class="qa__a"><p>Run <code>roster update</code>. It pulls the newest agents and skills, lists exactly which files changed, and skips anything you've edited locally — it records a hash of every file at install time, so it can tell an upstream change apart from your own. Updates are free for life; there is no renewal and no version you get cut off from.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span class="qa__n mono">06</span> Is this affiliated with Anthropic?<span class="qa__ic">+</span></summary>
+        <div class="qa__a"><p>No. Roster is an independent, unofficial product. It isn't affiliated with, endorsed by or sponsored by Anthropic. "Claude", "Claude Code" and "Anthropic" are trademarks of Anthropic.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span class="qa__n mono">07</span> What's the refund policy?<span class="qa__ic">+</span></summary>
+        <div class="qa__a"><p>14 days, no interrogation. Install it, put it on a real project, and if it doesn't earn its place, email us and we'll refund you in full.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ FINAL CTA + DASHBOARD ═══════════════ -->
+<section class="sec finale">
+  <div class="wrap">
+    <h2 class="finale__h" data-reveal>Stop being the bottleneck.<br class="br-d"> Ship like a team.</h2>
+    <p class="finale__p" data-reveal>
+      12 specialists for code and growth, installed into Claude Code with one command.
+      One payment, yours for life.
+    </p>
+    <div class="hero__cta" data-reveal>
+      <a class="btn btn--lg" href="#pricing">Get Roster <span class="arw">↗</span></a>
+    </div>
+    <p class="hero__meta mono" data-reveal>🔒 SECURE CHECKOUT · PAY ONCE, USE FOREVER</p>
+
+    <div class="dash" data-reveal>
+      <div class="dash__bar">
+        <span class="mono dash__path">roster / your-project / agents</span>
+        <span class="mono dash__live"><span class="dot dot--live"></span> 2 agents running</span>
+      </div>
+      <div class="dash__stats">
+        <div><span class="mono">Agents</span><b>12</b></div>
+        <div><span class="mono">Skills</span><b>8</b></div>
+        <div><span class="mono">Commands</span><b>10</b></div>
+        <div><span class="mono">Activity</span><b class="c-grn">Live</b></div>
+      </div>
+      <table class="dash__t">
+        <thead><tr><th>STATUS</th><th>AGENT</th><th>PROGRESS</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><span class="st st--done">Completed</span></td>
+            <td><code>tech-lead</code> <span class="c-dim">· plan auth feature</span><br><span class="c-dim sm">Fanned out 3 tasks · plan approved</span></td>
+            <td><span class="bars"><i class="on"></i><i class="on"></i><i class="on"></i></span></td>
+          </tr>
+          <tr>
+            <td><span class="st st--run">Running</span></td>
+            <td><code>react-specialist</code> <span class="c-dim">· build login UI</span><br><span class="c-dim sm">Auto-delegated · in progress</span></td>
+            <td><span class="bars"><i class="on"></i><i class="pulse"></i><i></i></span></td>
+          </tr>
+          <tr>
+            <td><span class="st st--done">Completed</span></td>
+            <td><code>security-auditor</code> <span class="c-dim">· pre-ship audit</span><br><span class="c-dim sm">0 critical · report ready</span></td>
+            <td><span class="bars"><i class="on"></i><i class="on"></i><i class="on"></i></span></td>
+          </tr>
+          <tr>
+            <td><span class="st st--wait">Queued</span></td>
+            <td><code>seo-specialist</code> <span class="c-dim">· launch blog post</span><br><span class="c-dim sm">Waiting on ship</span></td>
+            <td><span class="bars"><i></i><i></i><i></i></span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div class="foot__brand">
+      <a class="brand" href="#top">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="7.5" fill="#f2f2f0"/>
+          <path d="M9.4 22.6V9.4h6.9a4.05 4.05 0 011.1 7.95l3.9 5.25h-3.35l-3.6-5h-1.75v5H9.4zm3.2-7.5h3.4a1.75 1.75 0 100-3.5h-3.4v3.5z" fill="#0a0a0a"/>
+        </svg>
+        <span class="brand__name">Roster</span>
+      </a>
+      <p>Your standing engineering &amp; growth bench for Claude Code.</p>
+    </div>
+
+    <nav class="foot__cols" aria-label="Footer">
+      <div>
+        <h4 class="mono">PRODUCT</h4>
+        <a href="#inside">What's inside</a>
+        <a href="#benches">Benches</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div>
+        <h4 class="mono">FREE TOOLS</h4>
+        <a href="#">All free tools</a>
+        <a href="#">SKILL.md validator</a>
+        <a href="#">Repo context sizer</a>
+      </div>
+      <div>
+        <h4 class="mono">RESOURCES</h4>
+        <a href="#">Prompt library</a>
+        <a href="#">Blog</a>
+        <a href="#">Use cases</a>
+        <a href="#">Changelog</a>
+      </div>
+      <div>
+        <h4 class="mono">LEGAL</h4>
+        <a href="#">Terms</a>
+        <a href="#">Privacy</a>
+        <a href="#">Refunds</a>
+        <a href="#">Licenses</a>
+      </div>
+      <div>
+        <h4 class="mono">CONNECT</h4>
+        <a href="mailto:hello@roster.dev">hello@roster.dev</a>
+        <a href="#">roster.dev</a>
+        <a href="#">X (Twitter)</a>
+      </div>
+    </nav>
+  </div>
+
+  <div class="wrap foot__legal">
+    <p>
+      <strong>Independent and unofficial.</strong> Roster is not affiliated with, endorsed by or
+      sponsored by Anthropic. "Claude", "Claude Code" and "Anthropic" are trademarks of Anthropic.
+      Roster is a curated distribution; bundled components sourced from open-source projects under
+      MIT / Apache-2.0 licenses retain full attribution in the product's <code>CREDITS.md</code>.
+    </p>
+    <p class="foot__copy">© 2026 Roster. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
